@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HOSTELHUB | Find a PG Near PCCOE Pune</title>
+<meta name="description" content="Find comfortable and affordable PG accommodation near PCCOE, Akurdi, Pune.">
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="/">HOSTEL<span>HUB</span></a>
+  <div class="nav-links">
+    <a href="/" data-nav>Home</a>
+    <a href="/listings/" data-nav>Find PG</a>
+    <a href="/about/" data-nav>About</a>
+    <a href="/contact/" data-nav>Contact</a>
+    <a class="owner-btn" id="ownerLoginBtn" href="/owner/">Owner Login</a>
+    <a class="owner-btn hidden" id="dashBtn" href="/owner/">My Dashboard</a>
+    <button class="owner-btn alt hidden" id="logoutBtn" type="button">Logout</button>
+  </div>
+</nav>
+
+<main>
+
+<section class="hero">
+  <h1>Find Your Perfect <span>PG</span></h1>
+  <p>Looking for a PG near your college?<br>Find comfortable and affordable accommodation near PCCOE, Pune.</p>
+  <form class="search-box" action="/listings/" method="get">
+    <input type="text" name="q" placeholder="Enter area or PG name..." aria-label="Search by area or PG name">
+    <select name="max" aria-label="Select monthly budget">
+      <option value="all">Any Monthly Budget</option>
+      <option value="5000">Up to ₹5,000</option>
+      <option value="7000">Up to ₹7,000</option>
+      <option value="10000">Up to ₹10,000</option>
+      <option value="15000">Up to ₹15,000</option>
+    </select>
+    <button type="submit" class="search-btn">Search PG</button>
+  </form>
+</section>
+
+<section class="features">
+  <div class="feature"><div class="icon">📍</div><h3>Near Your College</h3><p>Explore accommodation options around your college.</p></div>
+  <div class="feature"><div class="icon">💰</div><h3>Student-Friendly Budget</h3><p>Compare monthly rents and choose your budget.</p></div>
+  <div class="feature"><div class="icon">🛏️</div><h3>Comfortable Living</h3><p>Explore options with Wi-Fi, food and other facilities.</p></div>
+</section>
+
+<section class="container">
+  <div class="section-heading">
+    <h2>Featured PGs</h2>
+    <p>A quick look at what is available right now.</p>
+  </div>
+  <div class="pg-container" id="featured"></div>
+  <div class="center"><a class="link-btn" href="/listings/">View all PGs →</a></div>
+</section>
+
+<section class="container alt">
+  <div class="section-heading">
+    <h2>How HostelHub Works</h2>
+    <p>Simple for students, free for PG owners.</p>
+  </div>
+  <div class="steps">
+    <div class="step-card">
+      <h3>🎓 For Students</h3>
+      <ol>
+        <li>Search by area, PG name or monthly budget.</li>
+        <li>Compare rent, distance from PCCOE and facilities.</li>
+        <li>Call or WhatsApp the owner directly and visit the PG.</li>
+      </ol>
+      <a class="link-btn" href="/listings/">Find a PG</a>
+    </div>
+    <div class="step-card">
+      <h3>🏠 For PG Owners</h3>
+      <ol>
+        <li>Create a free owner account.</li>
+        <li>Add your PG with rent, facilities and a photo.</li>
+        <li>Students contact you directly by phone or WhatsApp.</li>
+      </ol>
+      <a class="link-btn" href="/owner/#register">List your PG</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Own a PG near PCCOE?</h2>
+  <p>List it on HostelHub for free and reach students looking for a place to stay.</p>
+  <a class="link-btn light" href="/owner/#register">Get started</a>
+</section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <a class="logo" href="/">HOSTEL<span>HUB</span></a>
+      <p>Helping students find a place to call home near PCCOE, Akurdi, Pune.</p>
+      <p>Disclaimer: Listings marked "Sample" are illustrative examples, not verified properties. Always visit a PG before paying.</p>
+    </div>
+    <div>
+      <h4>Students</h4>
+      <ul>
+        <li><a href="/listings/">Find a PG</a></li>
+        <li><a href="/about/">About HostelHub</a></li>
+        <li><a href="/contact/">Contact &amp; FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>PG Owners</h4>
+      <ul>
+        <li><a href="/owner/">Owner Login</a></li>
+        <li><a href="/owner/#register">List your PG</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>&copy; 2026 HostelHub. All rights reserved.</p></div>
+</footer>
+
+<script type="module" src="/src/pages/home.js"></script>
+</body>
+</html>

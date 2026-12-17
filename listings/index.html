@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find PG | HOSTELHUB</title>
+<meta name="description" content="Browse and filter PG accommodations near PCCOE, Akurdi, Pune by area and budget.">
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="/">HOSTEL<span>HUB</span></a>
+  <div class="nav-links">
+    <a href="/" data-nav>Home</a>
+    <a href="/listings/" data-nav>Find PG</a>
+    <a href="/about/" data-nav>About</a>
+    <a href="/contact/" data-nav>Contact</a>
+    <a class="owner-btn" id="ownerLoginBtn" href="/owner/">Owner Login</a>
+    <a class="owner-btn hidden" id="dashBtn" href="/owner/">My Dashboard</a>
+    <button class="owner-btn alt hidden" id="logoutBtn" type="button">Logout</button>
+  </div>
+</nav>
+
+<main>
+
+<section class="page-header">
+  <h1>Find a <span>PG</span></h1>
+  <p>Filter PGs near PCCOE by area, name and monthly budget.</p>
+  <form class="search-box" id="searchForm">
+    <input type="text" id="locationSearch" placeholder="Enter area or PG name..." aria-label="Search by area or PG name">
+    <select id="budgetSearch" aria-label="Select monthly budget">
+      <option value="all">Any Monthly Budget</option>
+      <option value="5000">Up to ₹5,000</option>
+      <option value="7000">Up to ₹7,000</option>
+      <option value="10000">Up to ₹10,000</option>
+      <option value="15000">Up to ₹15,000</option>
+    </select>
+    <button type="submit" class="search-btn">Search PG</button>
+  </form>
+</section>
+
+<section class="container">
+  <div class="toolbar">
+    <p class="listing-info" id="resultCount" aria-live="polite">Loading PG listings…</p>
+    <label>Sort by
+      <select id="sortBy">
+        <option value="recommended">Newest first</option>
+        <option value="price">Rent: low to high</option>
+        <option value="price-desc">Rent: high to low</option>
+        <option value="dist">Distance from PCCOE</option>
+      </select>
+    </label>
+  </div>
+  <div class="pg-container" id="pgContainer"></div>
+  <div class="no-results hidden" id="noResults">
+    <h3>No PGs found!</h3>
+    <p>Try another location or increase your budget.</p>
+    <p style="margin-top:15px"><button type="button" class="link-btn" id="resetFilters">Clear filters</button></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <a class="logo" href="/">HOSTEL<span>HUB</span></a>
+      <p>Helping students find a place to call home near PCCOE, Akurdi, Pune.</p>
+      <p>Disclaimer: Listings marked "Sample" are illustrative examples, not verified properties. Always visit a PG before paying.</p>
+    </div>
+    <div>
+      <h4>Students</h4>
+      <ul>
+        <li><a href="/listings/">Find a PG</a></li>
+        <li><a href="/about/">About HostelHub</a></li>
+        <li><a href="/contact/">Contact &amp; FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>PG Owners</h4>
+      <ul>
+        <li><a href="/owner/">Owner Login</a></li>
+        <li><a href="/owner/#register">List your PG</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom"><p>&copy; 2026 HostelHub. All rights reserved.</p></div>
+</footer>
+
+<script type="module" src="/src/pages/listings.js"></script>
+</body>
+</html>
